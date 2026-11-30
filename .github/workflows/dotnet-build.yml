@@ -11,7 +11,7 @@ on:
   workflow_dispatch:
 
 env:
-  artifact-retention-days: 7
+  artifact-retention-days: 1
 
 jobs:
   build:
