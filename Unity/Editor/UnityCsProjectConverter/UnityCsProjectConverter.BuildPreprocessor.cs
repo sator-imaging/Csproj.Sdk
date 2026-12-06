@@ -1,4 +1,4 @@
-﻿/** Legacy-to-SDK-Style .csproj Converter for Unity
+/** Legacy-to-SDK-Style .csproj Converter for Unity
  ** (c) 2024 https://github.com/sator-imaging
  ** Licensed under the MIT License
  */
